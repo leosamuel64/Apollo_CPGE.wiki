@@ -1,1 +1,1 @@
-esd
+Apollo - Extension VSCode pour CPGE
