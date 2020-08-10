@@ -1,5 +1,5 @@
-# Symboles
-## Symboles Grecs
+
+# Symboles Grecs
 
 Préfixe | Résultat
 ---------|----------
@@ -35,9 +35,9 @@ Préfixe | Résultat
  `Omega` | Ω
 
 
-## Symboles Mathématiques
+# Symboles Mathématiques
 
-Prefix | Resultat
+Préfixe | Résultat
 ---------|----------
  `leq` |  ≤
  `geq` |  ≥
