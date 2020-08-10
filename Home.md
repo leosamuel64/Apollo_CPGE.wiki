@@ -3,4 +3,4 @@
 Fonctionnalités et syntaxes :
 - [Ocaml]()
 - [Python]()
-- [Symboles mathématiques]()
+- [Symboles]()
