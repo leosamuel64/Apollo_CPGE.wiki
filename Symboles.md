@@ -56,3 +56,4 @@ Préfixe | Résultat
  `inter` |  ∩
  `forall` |  ∀
  `exists` |  ∃
+ `int`,`entiere` |  ⌞⌟
